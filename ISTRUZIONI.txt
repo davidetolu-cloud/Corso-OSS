@@ -1,0 +1,8 @@
+CORSO OSS 2026–2027 — PUBBLICAZIONE
+1. Estrai lo ZIP sul Mac con doppio clic.
+2. Apri index.html nel browser per provare il sito in locale.
+3. Vai a https://github.com/davidetolu-cloud/Corso-OSS e scegli Code > Add file > Upload files.
+4. Trascina i quattro file index.html, style.css, data.js e app.js nella pagina di upload (non lo ZIP, non una cartella). Lascia il README esistente.
+5. Clicca Commit changes e conferma sul branch main.
+6. In Settings > Pages controlla che la sorgente sia main / (root). Attendi la pubblicazione, poi usa il link mostrato da GitHub Pages. Indirizzo previsto: https://davidetolu-cloud.github.io/Corso-OSS/
+Aggiornamenti: sostituisci i file modificati nella stessa posizione. Le schede sono contenute in data.js. Non caricare dispense originali o dati personali. I quiz non salvano risultati dopo il ricaricamento. Nessun account studente richiesto. Materiali da verificare con i docenti.
